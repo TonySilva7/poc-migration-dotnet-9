@@ -1,0 +1,157 @@
+# EditorConfig é usado para manter estilos de codificação consistentes
+# para múltiplos desenvolvedores trabalhando no mesmo projeto entre diferentes editores e IDEs.
+# https://editorconfig.org
+
+# Topo: aplica as configurações para o diretório raiz e desativa a busca em diretórios pai
+root = true
+
+# ========== Configurações Gerais para Todos os Arquivos ==========
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# ========== Configurações para Arquivos C# ==========
+[*.cs]
+# Indentação
+indent_style = space
+indent_size = 4
+
+# ========== C# Naming Conventions ==========
+# Convenção de nomenclatura para símbolos públicos
+dotnet_naming_style.pascal_case_style.required_prefix =
+dotnet_naming_style.pascal_case_style.required_suffix =
+dotnet_naming_style.pascal_case_style.word_separator =
+dotnet_naming_style.pascal_case_style.capitalization = pascal_case
+
+# Convenção de nomenclatura para símbolos privados
+dotnet_naming_style.camel_case_style.required_prefix =
+dotnet_naming_style.camel_case_style.required_suffix =
+dotnet_naming_style.camel_case_style.word_separator =
+dotnet_naming_style.camel_case_style.capitalization = camel_case
+
+# Constantes devem ser PascalCase
+dotnet_naming_rule.constants_should_be_pascal_case.severity = suggestion
+dotnet_naming_rule.constants_should_be_pascal_case.symbols = constants
+dotnet_naming_rule.constants_should_be_pascal_case.style = pascal_case_style
+dotnet_naming_symbols.constants.applicable_kinds = const
+dotnet_naming_symbols.constants.applicable_accessibilities = *
+dotnet_naming_symbols.constants.required_modifiers = const
+
+# Propriedades públicas devem ser PascalCase
+dotnet_naming_rule.public_members_pascal_case.severity = suggestion
+dotnet_naming_rule.public_members_pascal_case.symbols = public_symbols
+dotnet_naming_rule.public_members_pascal_case.style = pascal_case_style
+dotnet_naming_symbols.public_symbols.applicable_kinds = property,method,field,event
+dotnet_naming_symbols.public_symbols.applicable_accessibilities = public
+
+# Campos privados devem ser camelCase com underscore
+dotnet_naming_style.private_field_style.required_prefix = _
+dotnet_naming_style.private_field_style.required_suffix =
+dotnet_naming_style.private_field_style.word_separator =
+dotnet_naming_style.private_field_style.capitalization = camel_case
+
+dotnet_naming_rule.private_fields_underscore.severity = suggestion
+dotnet_naming_rule.private_fields_underscore.symbols = private_fields
+dotnet_naming_rule.private_fields_underscore.style = private_field_style
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+
+# ========== Formatação e Estilo de Código C# ==========
+# Preferir usar var quando o tipo é óbvio
+csharp_style_var_for_built_in_types = false:silent
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_var_elsewhere = false:silent
+
+# Preferir expressões throw simples
+csharp_style_throw_expression = true:suggestion
+
+# Preferir padrão de correspondência
+csharp_style_pattern_matching_over_as_with_null_check = true:suggestion
+csharp_style_pattern_matching_over_is_with_cast_check = true:suggestion
+
+# Usar condicional ternário quando apropriado
+csharp_style_conditional_delegate_call = true:suggestion
+
+# Preferir usar null-coalescing
+csharp_style_covariant_return_type = true:suggestion
+
+# Usar expressões switch simples
+csharp_style_simple_using_statement = true:suggestion
+
+# Inlined variable declarations
+csharp_style_inlined_variable_declaration = true:suggestion
+
+# ========== Espaçamento em C# ==========
+# Espaço antes de colchetes
+csharp_space_after_cast = false
+csharp_space_after_keywords_in_control_flow_statements = true
+csharp_space_between_method_call_parameter_list_parentheses = false
+csharp_space_between_method_declaration_parameter_list_parentheses = false
+csharp_space_between_parentheses = false
+csharp_space_before_colon_in_inheritance_clause = true
+csharp_space_after_colon_in_inheritance_clause = true
+csharp_space_around_binary_operators = before_and_after
+csharp_space_between_method_declaration_empty_parameter_list_parentheses = false
+csharp_space_between_method_call_name_and_opening_parenthesis = false
+csharp_space_between_method_call_empty_parameter_list_parentheses = false
+
+# ========== Quebra de Linhas em C# ==========
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+csharp_new_line_before_members_in_object_initializers = true
+csharp_new_line_before_members_in_anonymous_types = true
+csharp_new_line_between_query_expression_clauses = true
+
+# ========== Indentação em C# ==========
+csharp_indent_case_contents = true
+csharp_indent_switch_labels = true
+csharp_indent_labels = flush_left
+csharp_indent_block_contents = true
+csharp_indent_braces = false
+csharp_indent_case_contents_when_block = false
+
+# ========== Regras de Análise de Código .NET ==========
+# Suprimir possíveis exceções nulas (null-safety)
+dotnet_diagnostic.CS8602.severity = suggestion
+
+# IDE0055: Formatar código
+dotnet_diagnostic.IDE0055.severity = suggestion
+
+# IDE0005: Remover imports não utilizados
+dotnet_diagnostic.IDE0005.severity = suggestion
+
+# CA1062: Validar argumentos públicos
+dotnet_diagnostic.CA1062.severity = silent
+
+# CA1707: Identificadores não devem conter sublinhados
+dotnet_diagnostic.CA1707.severity = silent
+
+# CA1711: Identificadores não devem conter sufixos de tipo
+dotnet_diagnostic.CA1711.severity = silent
+
+# CA1720: Identificadores não devem conter nomes de tipo
+dotnet_diagnostic.CA1720.severity = silent
+
+# CA1815: Sobrescrever equals em tipos de valor
+dotnet_diagnostic.CA1815.severity = suggestion
+
+# IDE0160: Usar estilo de bloco simples
+csharp_prefer_simple_using_statement = true:suggestion
+
+# ========== Configurações para Arquivos JSON ==========
+[*.json]
+indent_style = space
+indent_size = 2
+
+# ========== Configurações para Arquivos XML/CSPROJ ==========
+[*.{csproj,xaml,xml}]
+indent_style = space
+indent_size = 2
+
+# ========== Configurações para Arquivos Markdown ==========
+[*.md]
+trim_trailing_whitespace = false
