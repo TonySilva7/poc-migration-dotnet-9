@@ -14,12 +14,9 @@ public class AuthorConfiguration : IEntityTypeConfiguration<Author>
     {
         builder.ToTable("Authors");
 
-        builder.Property(a => a.Name)
-            .IsRequired()
-            .HasMaxLength(200);
+        builder.Property(a => a.Name).IsRequired().HasMaxLength(200);
 
-        builder.Property(a => a.Email)
-            .HasMaxLength(100);
+        builder.Property(a => a.Email).HasMaxLength(100);
 
         builder.HasIndex(a => a.Email);
     }

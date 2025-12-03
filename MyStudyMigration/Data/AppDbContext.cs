@@ -13,9 +13,8 @@ public class AppDbContext : DbContext
     // Construtor: Recebe as opções de configuração do DbContext
     // Essas opções incluem a connection string e o provider (SQL Server)
     // O 'base(options)' passa as opções para a classe pai DbContext
-    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
-    {
-    }
+    public AppDbContext(DbContextOptions<AppDbContext> options)
+        : base(options) { }
 
     // ========== DbSets: Representam as tabelas no banco de dados ==========
 

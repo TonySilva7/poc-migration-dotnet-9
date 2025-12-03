@@ -1,4 +1,3 @@
-
 using Microsoft.EntityFrameworkCore;
 using MyStudyMigration.Data;
 
@@ -18,9 +17,7 @@ public class Program
         {
             // Configura o uso do SQL Server
             // Lê a connection string "DefaultConnection" do appsettings.json
-            options.UseSqlServer(
-                builder.Configuration.GetConnectionString("DefaultConnection")
-            );
+            options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
         });
 
         builder.Services.AddControllers();
@@ -38,7 +35,6 @@ public class Program
         app.UseHttpsRedirection();
 
         app.UseAuthorization();
-
 
         app.MapControllers();
 

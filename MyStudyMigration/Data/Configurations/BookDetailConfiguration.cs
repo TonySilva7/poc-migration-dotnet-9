@@ -13,13 +13,10 @@ public class BookDetailConfiguration : IEntityTypeConfiguration<BookDetail>
     {
         builder.ToTable("BookDetails");
 
-        builder.Property(bd => bd.Synopsis)
-            .HasColumnType("TEXT");
+        builder.Property(bd => bd.Synopsis).HasColumnType("TEXT");
 
-        builder.Property(bd => bd.Publisher)
-            .HasMaxLength(150);
+        builder.Property(bd => bd.Publisher).HasMaxLength(150);
 
-        builder.Property(bd => bd.Language)
-            .HasMaxLength(50);
+        builder.Property(bd => bd.Language).HasMaxLength(50);
     }
 }

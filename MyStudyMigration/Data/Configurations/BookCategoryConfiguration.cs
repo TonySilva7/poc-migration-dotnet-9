@@ -15,12 +15,14 @@ public class BookCategoryConfiguration : IEntityTypeConfiguration<BookCategory>
 
         builder.HasKey(j => new { j.BookId, j.CategoryId });
 
-        builder.HasOne(j => j.Book)
+        builder
+            .HasOne(j => j.Book)
             .WithMany()
             .HasForeignKey(j => j.BookId)
             .OnDelete(DeleteBehavior.Cascade);
 
-        builder.HasOne(j => j.Category)
+        builder
+            .HasOne(j => j.Category)
             .WithMany()
             .HasForeignKey(j => j.CategoryId)
             .OnDelete(DeleteBehavior.Cascade);
