@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyStudyMigration")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+901a2e80cbdecf3be28ec04cd862e6f9cad82af4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+695014827c86e364b2934a4a62f8cebd9ea1d6b5")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyStudyMigration")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyStudyMigration")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
